@@ -20,6 +20,3 @@ pip install -r requirements.txt
 
 streamlit run app.py
 
-## Live link
-
-http://localhost:8501/
